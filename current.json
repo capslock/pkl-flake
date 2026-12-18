@@ -1,9 +1,9 @@
 {
-  "tag_name": "0.33.1",
-  "published_at": "2026-11-18T18:18:43Z",
+  "tag_name": "0.33.2",
+  "published_at": "2026-12-17T19:58:00Z",
   "platforms": {
-    "linux-aarch64": "1y9nak6v5vdh4kabiq3cwghrbprkk0hz397hw4r78gdivab20xaa",
-    "linux-amd64": "0i3wq5nxqckbnmrfgx2alzsysxsznagkrl4mw84rs4ri9yxskg5c",
-    "macos-aarch64": "1dqnpahghllgmbmzy1l97a7fxpy6208f3gbf9fyp2msaabvdv4vg"
+    "linux-aarch64": "0cm9cniklbixz784xzzz5pphbhayglfrlm8ppn2x0wg07w3la2f4",
+    "linux-amd64": "1kidzc5s6an9yjfqdfvbdd5xv6qlc9w5hs4yj4x406wafyp55vdv",
+    "macos-aarch64": "0dpnvhl3m95qn5a37daly74vglkcn2f9qyagg1zp022h7n9md63z"
   }
 }
